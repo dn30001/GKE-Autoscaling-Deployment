@@ -1,8 +1,7 @@
 # GCP Workada Calibration: Deploy GKE, workloads, services, and autoscaling
 
-Step by step walkthough to deploy a sample GKE cluster with sample workloads, services and autoscaling. Also deploy a short load test showing autoscaling.
-
-
+Step by step walkthough to deploy a sample GKE cluster with sample workloads, services and autoscaling. Also deploy a short load BusyBox test showing autoscaling.
+<br><br>
 
 ### 1. Open Cloud Shell using the terminal icon in the Google Cloud console.
 
