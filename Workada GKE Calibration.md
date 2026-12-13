@@ -26,7 +26,7 @@ gcloud config list
 
 ### 3. Create the cluster
 ```
-gcloud container clusters create gke-autoscaling-lab \
+gcloud container clusters create <PROJECT_ID> \
   --location us-central1-a \
   --num-nodes <#> \
   --machine-type e2-standard-2 \
